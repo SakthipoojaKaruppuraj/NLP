@@ -24,6 +24,19 @@ X = vectorizer.fit_transform(reviews)
 # 6. Get vocabulary
 vocabulary = vectorizer.get_feature_names_out()
 
+# 7. Display words and their frequencies in the first review
+first_review_vector = X[0]
+
+first_review_indices = first_review_vector.indices
+first_review_counts = first_review_vector.data
+
+print("\nFirst Review - Word Frequencies:")
+
+for index, count in zip(first_review_indices, first_review_counts):
+    print(vocabulary[index], ":", count)
+
+
+
 # 7. Display results
 print("Bag of Words Completed!")
 
