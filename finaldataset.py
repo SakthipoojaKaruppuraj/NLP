@@ -1,31 +1,31 @@
 
 import pandas as pd
 
-# 1. Load the lemmatized dataset
+# 1. Load lemmatized dataset
 df = pd.read_csv("./data/lemmatized.csv")
 
-# 2. Display dataset information
-print("Final Dataset Shape:", df.shape)
+# 2. Select required columns
+final_df = df[["cleaned_review", "sentiment"]].copy()
+
+# 3. Handle missing values
+final_df["cleaned_review"] = final_df["cleaned_review"].fillna("")
+final_df["sentiment"] = final_df["sentiment"].fillna("")
+
+# 4. Check dataset information
+print("Final Dataset Shape:", final_df.shape)
 
 print("\nDataset Columns:")
-print(df.columns.tolist())
+print(final_df.columns.tolist())
 
-# 3. Check missing values
 print("\nMissing Values:")
-print(df.isnull().sum())
+print(final_df.isnull().sum())
 
-# 4. Check duplicate records
-print("\nDuplicate Records:", df.duplicated().sum())
+print("\nDuplicate Records:", final_df.duplicated().sum())
 
-# 5. Check sentiment distribution
 print("\nSentiment Distribution:")
-print(df["sentiment"].value_counts())
+print(final_df["sentiment"].value_counts())
 
-# 6. Display sample reviews
-print("\nSample Reviews:")
-print(df.head())
-
-# 7. Save the final cleaned dataset
-df.to_csv("./data/cleaned_dataset.csv", index=False)
+# 5. Save final cleaned dataset
+final_df.to_csv("./data/cleaned_dataset.csv", index=False)
 
 print("\nFinal Cleaned Dataset Saved Successfully!")
