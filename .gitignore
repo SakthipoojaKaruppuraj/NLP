@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large datasets and generated CSV outputs
+data/*.csv
+
+# NLTK local data
+nltk_data/
+
+# macOS & IDE files
+.DS_Store
+.vscode/
+.idea/
