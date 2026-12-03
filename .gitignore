@@ -2,14 +2,16 @@
 .venv/
 venv/
 env/
+.venv_w2v/
 
 # Python cache & bytecode
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Large datasets and generated CSV outputs
+# Large datasets and generated CSV/embedding outputs
 data/*.csv
+*.npy
 
 # NLTK local data
 nltk_data/
