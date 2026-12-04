@@ -1,0 +1,46 @@
+{
+    "model": "skipgram",
+    "accuracy": 0.8898,
+    "precision": 0.8899559823929571,
+    "recall": 0.8896,
+    "f1_score": 0.8897779555911183,
+    "best_validation_f1": 0.888065233506301,
+    "best_epoch": 5,
+    "confusion_matrix": [
+        [
+            4450,
+            550
+        ],
+        [
+            552,
+            4448
+        ]
+    ],
+    "classification_report": {
+        "Negative": {
+            "precision": 0.8896441423430628,
+            "recall": 0.89,
+            "f1-score": 0.8898220355928814,
+            "support": 5000.0
+        },
+        "Positive": {
+            "precision": 0.8899559823929571,
+            "recall": 0.8896,
+            "f1-score": 0.8897779555911183,
+            "support": 5000.0
+        },
+        "accuracy": 0.8898,
+        "macro avg": {
+            "precision": 0.88980006236801,
+            "recall": 0.8897999999999999,
+            "f1-score": 0.8897999955919998,
+            "support": 10000.0
+        },
+        "weighted avg": {
+            "precision": 0.88980006236801,
+            "recall": 0.8898,
+            "f1-score": 0.8897999955919997,
+            "support": 10000.0
+        }
+    }
+}
